@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoHand — Intelligent Prosthetic System</title>
+  <!-- ____________file fontawesome all min style css____________ -->
+  <link rel="stylesheet" href="./css/all.min.css">
+
+  <!-- ___________file style css____________ -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- __________file media query css_______ -->
+  <link rel="stylesheet" href="./css/media.css">
+
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <main>
+    <header>
+      <!-- NAV -->
+      <nav id="nav">
+        <a href="#home" class="nav-logo">Neo<span>Hand</span></a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#tech">Technology</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#how" onclick="toggleMenu()">How It Works</a>
+        <a href="#tech" onclick="toggleMenu()">Technology</a>
+        <a href="#team" onclick="toggleMenu()">Team</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+      </div>
+    </header>
+    <!-- ────────────────____________________ HERO ────────────────__________________ -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-circle c1"></div>
+        <div class="hero-circle c2"></div>
+        <div class="hero-circle c3"></div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="hero-tag">Graduation Project · 2026</div>
+          <h1 class="hero-title">The <span>Intelligent</span><br>Prosthetic Hand</h1>
+          <p class="hero-sub">A bio-signal driven robotic hand that restores natural movement through EMG sensing and
+            real-time AI — giving amputees back the independence they deserve.</p>
+          <div class="hero-actions">
+            <a href="#how" class="btn-primary">See How It Works →</a>
+            <a href="#team" class="btn-ghost">Meet the Team</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">6</span>
+              <span class="stat-label">DOF</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">94%</span>
+              <span class="stat-label">Accuracy</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">12ms</span>
+              <span class="stat-label">Response</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">8h</span>
+              <span class="stat-label">Battery Life</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hand-card">
+            <div class="live-badge"><span class="live-dot"></span> System Active</div>
+            <div class="hand-svg-wrap">
+              <img src="" alt="">
+              <div class="signal-ring"></div>
+              <div class="signal-ring"></div>
+              <div class="signal-ring"></div>
+
+            </div>
+            <div class="hand-specs">
+              <div class="spec-chip">
+                <span class="val">EMG</span>
+                <span class="key">Signal Type</span>
+              </div>
+              <div class="spec-chip">
+                <span class="val">AI</span>
+                <span class="key">Controller</span>
+              </div>
+              <div class="spec-chip">
+                <span class="val">BLE</span>
+                <span class="key">Connectivity</span>
+              </div>
+              <div class="spec-chip">
+                <span class="val">3D</span>
+                <span class="key">Printed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────____________________ ABOUT ────────────────__________________ -->
+    <section class="about-section  color-bg" id="about">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label">The Mission</span>
+          <h2 class="section-title">Bridging Biology<br>& Engineering</h2>
+          <p class="section-sub" style="margin-bottom:20px;">NeoHand was born from a simple belief: every person
+            deserves
+            full use of their body. We combine electromyography, machine learning, and precision robotics to create a
+            prosthetic hand that learns from you.</p>
+          <p class="section-sub">The result is a system that doesn't just mimic movement — it understands intention,
+            adapts in real-time, and grows more accurate with every use.</p>
+          <div class="about-pills">
+            <div class="pill"><span class="pill-dot"></span> EMG-Driven Control</div>
+            <div class="pill"><span class="pill-dot"></span> Real-Time AI</div>
+            <div class="pill"><span class="pill-dot"></span> Wireless Charging</div>
+            <div class="pill"><span class="pill-dot"></span> Lightweight Frame</div>
+            <div class="pill"><span class="pill-dot"></span> App Monitoring</div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card  blue">
+            <div class="about-icon blue"><i class="fa-solid fa-brain"></i></div>
+            <div>
+              <h4>Neural Signal Processing</h4>
+              <p>Six EMG sensors read raw muscle electrical signals at 1kHz, filtering noise and extracting meaningful
+                movement intent with sub-15ms latency.</p>
+            </div>
+          </div>
+          <div class="about-card green">
+            <div class="about-icon green"><i class="fa-solid fa-robot"></i></div>
+            <div>
+              <h4>Adaptive Machine Learning</h4>
+              <p>An onboard neural network classifies gestures and improves its model continuously as the user trains,
+                achieving up to 94% gesture accuracy.</p>
+            </div>
+          </div>
+          <div class="about-card  red">
+            <div class="about-icon red"><i class="fa-solid fa-bolt"></i></div>
+            <div>
+              <h4>Precision Servo Actuation</h4>
+              <p>Six independently controlled servo motors drive each finger with millimeter precision, replicating the
+                full natural range of human hand motion.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────____________________ HOW IT WORKS ────────────────__________________________ -->
+    <section class="how-section" id="how">
+      <div class="how-inner">
+        <div class="section-header" style="text-align:center; display:flex; flex-direction:column; align-items:center;">
+          <span class="section-label">The Process</span>
+          <h2 class="section-title">How NeoHand Works</h2>
+          <p class="section-sub" style="text-align:center;">From muscle impulse to mechanical movement — the full signal
+            chain in four stages.</p>
+        </div>
+
+        <div class="how-steps">
+          <div class="step reveal">
+            <div class="step-num">01</div>
+            <div class="step-icon"><i class="fa-solid fa-hand-back-fist"></i></div>
+            <h4>Muscle Signal Capture</h4>
+            <p>Six dry EMG electrodes placed on residual limb muscles detect micro-voltage electrical impulses generated
+              when muscles contract or relax.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">02</div>
+            <div class="step-icon"><i class="fa-solid fa-microscope"></i></div>
+            <h4>Signal Amplification & Filtering</h4>
+            <p>A custom instrumentation amplifier boosts signals 1000×, while a 20–500Hz bandpass filter removes ECG
+              artifacts and powerline noise.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">03</div>
+            <div class="step-icon"><i class="fa-solid fa-brain"></i></div>
+            <h4>AI Gesture Classification</h4>
+            <p>An onboard neural network extracts time-domain features and classifies the intended gesture in under 12ms
+              —
+              faster than a human blink.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">04</div>
+            <div class="step-icon"><i class="fa-solid fa-hand"></i></div>
+            <h4>Motor Execution</h4>
+            <p>The microcontroller sends PWM signals to six servo motors, driving each finger to its target position
+              with
+              ±2° positional accuracy.</p>
+          </div>
+        </div>
+
+        <!-- Signal flow diagram -->
+        <div class="signal-flow">
+          <p class="signal-flow-title">
+            Signal Flow Diagram
+          </p>
+
+          <div class="signal-flow-wrapper">
+
+            <!-- _________Box 1_________ -->
+            <div class="signal-box">
+              <div class="signal-icon"><i class="fa-solid fa-hand-back-fist"></i></div>
+              <div class="signal-heading">Muscle</div>
+              <div class="signal-sub">EMG Signal</div>
+            </div>
+
+            <div class="signal-line"></div>
+
+            <!-- __________Box 2__________ -->
+            <div class="signal-box">
+              <div class="signal-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+              <div class="signal-heading">Sensor Array</div>
+              <div class="signal-sub">6 Electrodes</div>
+            </div>
+
+            <div class="signal-line"></div>
+
+            <!-- _________Box 3________ -->
+            <div class="signal-box active">
+              <div class="signal-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <div class="signal-heading">Amplifier</div>
+              <div class="signal-sub">×1000 Gain</div>
+            </div>
+
+            <div class="signal-line"></div>
+
+            <!-- _______Box 4________ -->
+            <div class="signal-box active">
+              <div class="signal-icon"><i class="fa-solid fa-brain"></i></div>
+              <div class="signal-heading">AI Model</div>
+              <div class="signal-sub">12ms latency</div>
+            </div>
+
+            <div class="signal-line"></div>
+
+            <!-- ___________Box 5__________ -->
+            <div class="signal-box dark">
+              <div class="signal-icon"><i class="fa-solid fa-hand"></i></div>
+              <div class="signal-heading">Hand Motion</div>
+              <div class="signal-sub">6 DOF</div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────____________________ TECHNOLOGY  ────────────────__________________________ -->
+    <section id="tech">
+      <div style="max-width:1200px; margin:0 auto;">
+        <div class="section-header">
+          <span class="section-label">Under the Hood</span>
+          <h2 class="section-title">Core Technology</h2>
+          <p class="section-sub">Every layer of the system — from hardware to software — engineered for reliability,
+            accuracy, and user comfort.</p>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-card featured reveal">
+            <div class="tech-label">Primary Intelligence Layer</div>
+            <h3>Gesture Recognition Neural Network</h3>
+            <p>A lightweight convolutional neural network trained on 50,000+ gesture samples classifies 12 distinct hand
+              gestures in real-time. The model runs entirely on the embedded microcontroller — no cloud, no latency,
+              full
+              privacy.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">CNN Architecture</span>
+              <span class="tech-tag">Edge Inference</span>
+              <span class="tech-tag">12 Gestures</span>
+              <span class="tech-tag">Embedded C++</span>
+            </div>
+            <div class="tech-number">AI</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-label">Hardware</div>
+            <h3>EMG Electrode System</h3>
+            <p>Custom-designed dry electrodes with active shielding for reliable skin contact and clean signals without
+              conductive gel.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Dry Electrodes</span>
+              <span class="tech-tag">1kHz Sampling</span>
+              <span class="tech-tag">Active Shielding</span>
+            </div>
+            <div class="tech-number">01</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-label">Control</div>
+            <h3>Microcontroller Core</h3>
+            <p>ARM Cortex-M4 running at 168MHz handles signal acquisition, AI inference, and motor control
+              simultaneously
+              with deterministic timing.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">STM32</span>
+              <span class="tech-tag">168MHz</span>
+              <span class="tech-tag">FreeRTOS</span>
+            </div>
+            <div class="tech-number">02</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-label">Mechanics</div>
+            <h3>Tendon-Drive Actuation</h3>
+            <p>Nylon tendons routed through low-friction guides replicate biological flexor/extensor mechanics for
+              smooth,
+              natural finger movement.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">6 Servos</span>
+              <span class="tech-tag">±2° Precision</span>
+              <span class="tech-tag">3D Printed</span>
+            </div>
+            <div class="tech-number">03</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-label">Power</div>
+            <h3>Wireless Charging System</h3>
+            <p>Qi-compatible 2000mAh Li-Po battery with smart BMS provides 8 hours of continuous use. Zero cables — just
+              place and charge.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Qi Wireless</span>
+              <span class="tech-tag">8h Life</span>
+              <span class="tech-tag">Smart BMS</span>
+            </div>
+            <div class="tech-number">04</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-label">Connectivity</div>
+            <h3>Companion App & Monitoring</h3>
+            <p>BLE 5.0 streams live EMG data and hand telemetry to a mobile app for real-time calibration, rehab
+              progress
+              tracking, and gesture training.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">BLE 5.0</span>
+              <span class="tech-tag">Live Telemetry</span>
+              <span class="tech-tag">Rehab Tracking</span>
+            </div>
+            <div class="tech-number">05</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────____________________ FEATURES  ────────────────__________________________ -->
+    <section class="features-section  color-bg" id="features">
+      <div class="features-inner">
+        <div class="section-header" style="text-align:center; display:flex; flex-direction:column; align-items:center;">
+          <span class="section-label">Key Capabilities</span>
+          <h2 class="section-title">Built for Real Life</h2>
+          <p class="section-sub" style="text-align:center;">Every feature was designed around one question: what does a
+            real user need every day?</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+            <h4>12 Distinct Gestures</h4>
+            <p>Pinch, grip, point, lateral grasp, tripod, and more — covering the everyday actions that matter most.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h4>12ms Response Time</h4>
+            <p>Near-instantaneous response that feels natural and keeps up with fast, instinctive movements.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
+            <h4>Personalized AI Model</h4>
+            <p>The system trains on the individual user's EMG patterns, becoming uniquely calibrated over time.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-battery-full"></i></div>
+            <h4>Wireless Charging</h4>
+            <p>Qi-standard wireless charging pad. Place it down overnight, wake up to a full 8 hours of power.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h4>Rehab App</h4>
+            <p>Track muscle signal quality, gesture accuracy, and rehabilitation progress over weeks and months.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-cubes"></i></div>
+            <h4>Lightweight 3D Frame</h4>
+            <p>PETG-printed structural frame weighs under 380g — lighter than a full water bottle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  ────────────────____________________ TEAM  ────────────────__________________________ -->
+    <section class="team-section" id="team">
+      <div class="team-inner">
+        <div class="section-header">
+          <span class="section-label">The People</span>
+          <h2 class="section-title">Meet the Team</h2>
+          <p class="section-sub">Eight engineers, one mission. A multidisciplinary team spanning biomedical signals,
+            embedded systems, AI, and mechanical design.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar a1"><span>AM</span></div>
+            <div class="team-info">
+              <div class="team-name">Ahmed Mohamed</div>
+              <div class="team-role">Team Lead · Embedded Systems</div>
+              <div class="team-contrib">Microcontroller Architecture</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a2">MH</div>
+            <div class="team-info">
+              <div class="team-name">Mohamed Hassan</div>
+              <div class="team-role">AI & Signal Processing</div>
+              <div class="team-contrib">Neural Network Design</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a3">SA</div>
+            <div class="team-info">
+              <div class="team-name">Sara Ahmed</div>
+              <div class="team-role">Biomedical Engineering</div>
+              <div class="team-contrib">EMG Electrode System</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a4">OA</div>
+            <div class="team-info">
+              <div class="team-name">Omar Ali</div>
+              <div class="team-role">Mechanical Design</div>
+              <div class="team-contrib">3D Frame & Tendon Drive</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a5">NM</div>
+            <div class="team-info">
+              <div class="team-name">Nour Mohamed</div>
+              <div class="team-role">Mobile App Development</div>
+              <div class="team-contrib">Companion App & BLE</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a6">KS</div>
+            <div class="team-info">
+              <div class="team-name">Kareem Sameh</div>
+              <div class="team-role">Power Systems</div>
+              <div class="team-contrib">Wireless Charging & BMS</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a7">RA</div>
+            <div class="team-info">
+              <div class="team-name">Rana Ashraf</div>
+              <div class="team-role">Software & Testing</div>
+              <div class="team-contrib">Firmware & QA</div>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar a8">YT</div>
+            <div class="team-info">
+              <div class="team-name">Youssef Tarek</div>
+              <div class="team-role">PCB & Electronics</div>
+              <div class="team-contrib">Amplifier Circuit Design</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────____________________ SUPERVISOR  ────────────────__________________________ -->
+    <div class="supervisor-band">
+      <div class="supervisor-inner">
+        <div class="supervisor-avatar">DS</div>
+        <div class="supervisor-text">
+          <span class="sup-label">Project Supervisor</span>
+          <div class="sup-name">Dr. [Supervisor Name]</div>
+          <div class="sup-title">Professor of Biomedical Engineering · Faculty of Engineering</div>
+        </div>
+        <div class="supervisor-divider"></div>
+        <p class="supervisor-quote">"This project represents exactly the kind of human-centered engineering we strive
+          for
+          — technology that directly improves lives through scientific rigour and creative problem-solving."</p>
+      </div>
+    </div>
+
+    <!--  ────────────────____________________ TECH STACK  ────────────────__________________________-->
+    
+    <script>
+      const nav = document.getElementById('nav');
+      window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 20);
+      });
+
+      function toggleMenu() {
+        document.getElementById('mobileMenu').classList.toggle('open');
+      }
+
+      document.addEventListener('click', e => {
+        const menu = document.getElementById('mobileMenu');
+        const ham = document.getElementById('hamburger');
+        if (!menu.contains(e.target) && !ham.contains(e.target)) {
+          menu.classList.remove('open');
+        }
+      });
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach((entry, i) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => entry.target.classList.add('visible'), i * 80);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const target = document.querySelector(a.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    </script>
+
+  </main>
+</body>
+
+</html>

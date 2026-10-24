@@ -1,0 +1,128 @@
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .how-section .how-inner .how-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .how-section .how-inner .how-steps::before {
+    display: none;
+  }
+
+  .team-inner .team-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+.tech-grid .tech-card.featured {
+    grid-column: span 1;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    display: none;
+  }
+
+  .about-section .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .team-inner .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stack-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .supervisor-inner {
+    flex-wrap: wrap;
+  }
+
+  .supervisor-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  section {
+    padding: 70px 5%;
+  }
+
+  .hero {
+    padding: calc(var(--nav-h) + 40px) 5% 60px;
+  }
+
+  .how-section .how-inner .signal-flow {
+    padding: 24px;
+  }
+
+  .signal-flow .signal-flow-wrapper .signal-box {
+    min-width: 90px;
+    padding: 12px 14px;
+  }
+
+  .signal-heading {
+    font-size: 0.7rem;
+  }
+
+  .signal-sub {
+    font-size: 0.62rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-inner .team-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .stack-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .how-section .how-inner .how-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-grid .hero-text .hero-stats {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
